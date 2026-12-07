@@ -13,3 +13,6 @@ if (/^62\d{8,}$/.test(KONTAK.wa)) {
 if (!KONTAK.email.includes("contoh.com")) {
   document.querySelectorAll(".kontak-email").forEach((a) => (a.href = `mailto:${KONTAK.email}`));
 }
+if (KONTAK.ig !== "username_instagram") {
+  set(".kontak-ig", `https://instagram.com/${KONTAK.ig}`);
+}
